@@ -1,0 +1,57 @@
+version: "3.8"
+
+services:
+  memcached-fe2131art:
+    # Official Memcached image (library/memcached on
+    # Docker Hub, the Docker Official Image), version-
+    # pinned to the 1.6.46 release tag, not latest.
+    image: memcached:1.6.46
+    container_name: memcached-fe2131art
+    restart: unless-stopped
+    # No volumes are mounted on purpose. Memcached is an
+    # in-memory cache: it keeps no data on disk, so there
+    # is nothing for a TOS data folder to hold and cached
+    # data is lost when the app restarts (disclosed in
+    # the .lang, all 26 languages; the Adminer no-volume
+    # shape). An empty start is the normal start.
+    # Memcached protocol only (11211 inside the
+    # container). Memcached has no web interface;
+    # applications connect with a Memcached client. No
+    # other port is published, and upstream's UDP
+    # listener is off by default (verified live:
+    # udpport 0).
+    ports:
+      - "18153:11211"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image declares User
+    # memcache, so the server already runs unprivileged
+    # by design, and its entrypoint only prepends the
+    # memcached command when given flags. No
+    # entrypoint/command override either: the image's
+    # own Cmd (memcached, no flags) boots the server
+    # with upstream's compiled defaults, including the
+    # 64 MB cache limit (verified live: maxbytes
+    # 67108864). No credential is packaged: SASL
+    # authentication is off by default and the protocol
+    # is unencrypted, so anyone who can reach the port
+    # can read, write, delete and flush cached data —
+    # trusted LAN only, never expose it to the internet
+    # (see the .lang, disclosed in all 26 languages).
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config, and
+      # the image ships no nc/curl/wget. The probe uses
+      # the image's own bash /dev/tcp to send the
+      # protocol's version command and checks the
+      # VERSION reply (verified live: exit 0 against the
+      # running server, exit 1 against a wrong port).
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/11211 && printf 'version\\r\\n' >&3 && head -n 1 <&3 | grep -q '^VERSION'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18153
+    protocol: http

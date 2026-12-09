@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Memcached TOS 7 Docker application.
+# File name MUST be: memcached.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached 是 TerraMaster NAS 上的开源内存对象缓存系统，在单个容器中提供快速的键值缓存端点。基于官方 Memcached 容器镜像打包（BSD-3-Clause）；缓存最多占用 64 MB 内存且不写入磁盘，因此应用重启后缓存数据会丢失。仅发布 Memcached 协议端口。没有身份验证且连接未加密，任何能访问该端口的人都可以读取、写入、删除和清空缓存数据。请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 36 MB。"
+
+[zh-hk]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached 是 TerraMaster NAS 上的開源記憶體物件快取系統，在單個容器中提供快速的鍵值快取端點。基於官方 Memcached 容器映像打包（BSD-3-Clause）；快取最多佔用 64 MB 記憶體且不寫入磁碟，因此應用程式重新啟動後快取資料會遺失。僅發布 Memcached 協定連接埠。沒有身分驗證且連線未加密，任何能存取該連接埠的人都可以讀取、寫入、刪除和清空快取資料。請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 36 MB。"
+
+[en-us]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached is an open-source in-memory object caching system on your TerraMaster NAS, providing a fast key-value cache endpoint in a single container. Packaged from the official Memcached container image (BSD-3-Clause); the cache holds up to 64 MB in memory and is not stored on disk, so cached data is lost when the app restarts. Only the Memcached protocol port is published. There is no authentication and the connection is unencrypted, so anyone who can reach the port can read, write, delete and flush cached data. Trusted LAN only, never expose it to the internet. The first download is about 36 MB."
+
+[ko-kr]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached는 TerraMaster NAS에서 단일 컨테이너로 빠른 키-값 캐시 엔드포인트를 제공하는 오픈소스 인메모리 객체 캐싱 시스템입니다. 공식 Memcached 컨테이너 이미지(BSD-3-Clause)로 패키징되었으며, 캐시는 메모리에 최대 64 MB까지 저장되고 디스크에는 저장되지 않으므로 앱이 재시작되면 캐시 데이터가 사라집니다. Memcached 프로토콜 포트만 공개됩니다. 인증이 없고 연결이 암호화되지 않아 포트에 접근할 수 있는 누구나 캐시 데이터를 읽고 쓰고 삭제하고 비울 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 36 MB입니다."
+
+[ja-jp]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached は TerraMaster NAS 上で動作するオープンソースのインメモリ・オブジェクトキャッシュで、単一コンテナで高速なキー・バリューキャッシュのエンドポイントを提供します。公式 Memcached コンテナイメージ（BSD-3-Clause）でパッケージングされ、キャッシュはメモリ上に最大 64 MB まで保持されディスクには保存されないため、アプリの再起動でキャッシュデータは失われます。公開されるのは Memcached プロトコルのポートのみです。認証はなく接続は暗号化されていないため、ポートに到達できる人は誰でもキャッシュデータの読み取り・書き込み・削除・全消去ができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 36 MB です。"
+
+[de-de]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached ist ein Open-Source-System für In-Memory-Objekt-Caching auf Ihrem TerraMaster NAS und bietet einen schnellen Key-Value-Cache-Endpunkt in einem einzigen Container. Gepackt aus dem offiziellen Memcached-Container-Image (BSD-3-Clause); der Cache hält bis zu 64 MB im Speicher und wird nicht auf der Festplatte gespeichert, sodass zwischengespeicherte Daten beim Neustart der App verloren gehen. Nur der Memcached-Protokollport wird veröffentlicht. Es gibt keine Authentifizierung und die Verbindung ist unverschlüsselt, sodass jeder, der den Port erreichen kann, zwischengespeicherte Daten lesen, schreiben, löschen und leeren kann. Nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Der erste Download beträgt etwa 36 MB."
+
+[fr-fr]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached est un système de cache d'objets en mémoire open source sur votre NAS TerraMaster, fournissant un point de terminaison de cache clé-valeur rapide dans un seul conteneur. Packagé à partir de l'image de conteneur officielle Memcached (BSD-3-Clause) ; le cache contient jusqu'à 64 Mo en mémoire et n'est pas stocké sur disque, les données en cache sont donc perdues au redémarrage de l'application. Seul le port du protocole Memcached est publié. Il n'y a aucune authentification et la connexion n'est pas chiffrée, donc quiconque peut atteindre le port peut lire, écrire, supprimer et vider les données en cache. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement est d'environ 36 Mo."
+
+[it-it]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached è un sistema open source di caching di oggetti in memoria sul tuo NAS TerraMaster, che fornisce un endpoint di cache chiave-valore veloce in un singolo container. Pacchettizzato dall'immagine container ufficiale di Memcached (BSD-3-Clause); la cache contiene fino a 64 MB in memoria e non viene salvata su disco, quindi i dati in cache vengono persi al riavvio dell'app. Viene pubblicata solo la porta del protocollo Memcached. Non c'è autenticazione e la connessione non è crittografata, quindi chiunque possa raggiungere la porta può leggere, scrivere, eliminare e svuotare i dati in cache. Solo LAN fidata, non esporlo mai a Internet. Il primo download è di circa 36 MB."
+
+[es-es]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached es un sistema de caché de objetos en memoria de código abierto en tu NAS TerraMaster, que proporciona un punto de conexión de caché clave-valor rápido en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de Memcached (BSD-3-Clause); la caché guarda hasta 64 MB en memoria y no se almacena en disco, por lo que los datos en caché se pierden cuando la aplicación se reinicia. Solo se publica el puerto del protocolo Memcached. No hay autenticación y la conexión no está cifrada, por lo que cualquiera que pueda llegar al puerto puede leer, escribir, borrar y vaciar los datos en caché. Solo en una LAN de confianza, nunca lo expongas a Internet. La primera descarga es de unos 36 MB."
+
+[hu-hu]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "A Memcached egy nyílt forráskódú, memóriában működő objektum-gyorsítótárazó rendszer a TerraMaster NAS-on, amely gyors kulcs-érték gyorsítótár-végpontot biztosít egyetlen konténerben. A hivatalos Memcached konténerképből csomagolva (BSD-3-Clause); a gyorsítótár legfeljebb 64 MB-ot tart a memóriában, és nem tárolódik lemezen, így az alkalmazás újraindításakor a gyorsítótárazott adatok elvesznek. Csak a Memcached protokoll portja kerül közzétételre. Nincs hitelesítés, és a kapcsolat titkosítatlan, így bárki, aki eléri a portot, olvashatja, írhatja, törölheti és ürítheti a gyorsítótárazott adatokat. Csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 36 MB."
+
+[pl-pl]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached to otwartoźródłowy system buforowania obiektów w pamięci na Twoim NAS TerraMaster, zapewniający szybki punkt końcowy pamięci podręcznej klucz-wartość w jednym kontenerze. Spakowany z oficjalnego obrazu kontenera Memcached (BSD-3-Clause); pamięć podręczna przechowuje do 64 MB w pamięci i nie jest zapisywana na dysku, więc dane z pamięci podręcznej są tracone po ponownym uruchomieniu aplikacji. Publikowany jest tylko port protokołu Memcached. Nie ma uwierzytelniania, a połączenie jest nieszyfrowane, więc każdy, kto może dotrzeć do portu, może odczytywać, zapisywać, usuwać i opróżniać dane z pamięci podręcznej. Tylko zaufana sieć LAN, nigdy nie wystawiaj go do Internetu. Pierwsze pobranie to około 36 MB."
+
+[tr-tr]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached, TerraMaster NAS'ınızda tek bir kapsayıcıda hızlı bir anahtar-değer önbellek uç noktası sağlayan açık kaynaklı, bellek içi nesne önbelleğe alma sistemidir. Resmi Memcached kapsayıcı görüntüsünden paketlenmiştir (BSD-3-Clause); önbellek bellekte 64 MB'a kadar veri tutar ve diskte saklanmaz, bu nedenle uygulama yeniden başlatıldığında önbelleğe alınan veriler kaybolur. Yalnızca Memcached protokol bağlantı noktası yayınlanır. Kimlik doğrulama yoktur ve bağlantı şifrelenmemiştir, bu nedenle bağlantı noktasına ulaşabilen herkes önbelleğe alınan verileri okuyabilir, yazabilir, silebilir ve temizleyebilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 36 MB'dir."
+
+[ru-ru]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached — это система кэширования объектов в памяти с открытым исходным кодом на вашем NAS TerraMaster, предоставляющая быстрый конечный пункт кэша «ключ-значение» в одном контейнере. Упаковано из официального образа контейнера Memcached (BSD-3-Clause); кэш хранит до 64 МБ в памяти и не сохраняется на диск, поэтому кэшированные данные теряются при перезапуске приложения. Публикуется только порт протокола Memcached. Аутентификации нет, а соединение не зашифровано, поэтому любой, кто может достичь порта, может читать, записывать, удалять и очищать кэшированные данные. Только доверенная локальная сеть, никогда не открывайте доступ из Интернета. Первая загрузка составляет около 36 МБ."
+
+[pt-pt]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "O Memcached é um sistema de cache de objetos em memória de código aberto no seu NAS TerraMaster, fornecendo um endpoint de cache chave-valor rápido num único contentor. Empacotado a partir da imagem de contentor oficial do Memcached (BSD-3-Clause); a cache guarda até 64 MB em memória e não é armazenada em disco, pelo que os dados em cache são perdidos quando a aplicação reinicia. Apenas a porta do protocolo Memcached é publicada. Não há autenticação e a ligação não é encriptada, pelo que qualquer pessoa que consiga alcançar a porta pode ler, escrever, apagar e limpar os dados em cache. Apenas LAN fidedigna, nunca o exponha à Internet. O primeiro download é de cerca de 36 MB."
+
+[cs-cz]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached je open-source systém pro ukládání objektů do mezipaměti v paměti na vašem NAS TerraMaster, který poskytuje rychlý koncový bod mezipaměti klíč-hodnota v jediném kontejneru. Zabalen z oficiálního obrazu kontejneru Memcached (BSD-3-Clause); mezipaměť drží až 64 MB v paměti a neukládá se na disk, takže data v mezipaměti se při restartu aplikace ztratí. Publikuje se pouze port protokolu Memcached. Není zde žádné ověřování a spojení není šifrované, takže kdokoli, kdo se k portu dostane, může data v mezipaměti číst, zapisovat, mazat a vyprazdňovat. Pouze důvěryhodná LAN, nikdy jej nevystavujte internetu. První stažení má asi 36 MB."
+
+[da-dk]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached er et open source in-memory objekt-caching-system på din TerraMaster NAS, der leverer et hurtigt nøgle-værdi-cache-endepunkt i en enkelt container. Pakket fra det officielle Memcached-containerimage (BSD-3-Clause); cachen rummer op til 64 MB i hukommelsen og gemmes ikke på disk, så cachelagrede data går tabt, når appen genstarter. Kun Memcached-protokolporten offentliggøres. Der er ingen godkendelse, og forbindelsen er ukrypteret, så enhver, der kan nå porten, kan læse, skrive, slette og tømme cachelagrede data. Kun betroet LAN, udsæt den aldrig for internettet. Den første download er på omkring 36 MB."
+
+[nl-nl]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached is een open-source in-memory objectcaching-systeem op uw TerraMaster NAS dat een snel sleutel-waarde-cache-eindpunt biedt in één container. Verpakt vanuit de officiële Memcached-containerimage (BSD-3-Clause); de cache bewaart tot 64 MB in het geheugen en wordt niet op schijf opgeslagen, dus gecachete gegevens gaan verloren wanneer de app opnieuw start. Alleen de Memcached-protocolpoort wordt gepubliceerd. Er is geen authenticatie en de verbinding is onversleuteld, dus iedereen die de poort kan bereiken, kan gecachete gegevens lezen, schrijven, verwijderen en leegmaken. Alleen vertrouwd LAN, stel het nooit bloot aan internet. De eerste download is ongeveer 36 MB."
+
+[nb-no]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached er et åpen kildekode-system for objektbufring i minnet på din TerraMaster NAS, som gir et raskt nøkkel-verdi-bufferendepunkt i én enkelt container. Pakket fra det offisielle Memcached-containerbildet (BSD-3-Clause); bufferen holder opptil 64 MB i minnet og lagres ikke på disk, så bufrede data går tapt når appen starter på nytt. Bare Memcached-protokollporten publiseres. Det er ingen autentisering og tilkoblingen er ukryptert, så alle som kan nå porten kan lese, skrive, slette og tømme bufrede data. Kun pålitelig LAN, eksponer den aldri for internett. Den første nedlastingen er på omtrent 36 MB."
+
+[sv-se]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached är ett in-memory objektcaching-system med öppen källkod på din TerraMaster NAS, som tillhandahåller en snabb nyckel-värde-cache-slutpunkt i en enda container. Paketerad från den officiella Memcached-containeravbildningen (BSD-3-Clause); cachen rymmer upp till 64 MB i minnet och lagras inte på disk, så cachade data går förlorade när appen startar om. Endast Memcached-protokollporten publiceras. Det finns ingen autentisering och anslutningen är okrypterad, så alla som kan nå porten kan läsa, skriva, radera och tömma cachade data. Endast betrott LAN, exponera den aldrig mot internet. Den första nedladdningen är cirka 36 MB."
+
+[el-gr]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Το Memcached είναι ένα σύστημα προσωρινής αποθήκευσης αντικειμένων στη μνήμη ανοιχτού κώδικα στο TerraMaster NAS σας, παρέχοντας ένα γρήγορο τελικό σημείο προσωρινής μνήμης κλειδιού-τιμής σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ Memcached (BSD-3-Clause)· η προσωρινή μνήμη κρατά έως 64 MB στη μνήμη και δεν αποθηκεύεται σε δίσκο, επομένως τα δεδομένα της χάνονται όταν η εφαρμογή επανεκκινείται. Δημοσιεύεται μόνο η θύρα πρωτοκόλλου Memcached. Δεν υπάρχει έλεγχος ταυτότητας και η σύνδεση είναι ακρυπτογράφητη, επομένως όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάσει, να γράψει, να διαγράψει και να αδειάσει τα δεδομένα της προσωρινής μνήμης. Μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 36 MB."
+
+[ro-ro]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached este un sistem open-source de cache de obiecte în memorie pe NAS-ul dvs. TerraMaster, oferind un endpoint rapid de cache cheie-valoare într-un singur container. Ambalat din imaginea oficială de container Memcached (BSD-3-Clause); cache-ul păstrează până la 64 MB în memorie și nu este stocat pe disc, astfel încât datele din cache se pierd când aplicația repornește. Este publicat doar portul protocolului Memcached. Nu există autentificare și conexiunea este necriptată, astfel încât oricine poate ajunge la port poate citi, scrie, șterge și goli datele din cache. Doar LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare este de aproximativ 36 MB."
+
+[th-th]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached เป็นระบบแคชออบเจ็กต์ในหน่วยความจำแบบโอเพนซอร์สบน TerraMaster NAS ของคุณ ให้จุดปลายทางแคชคีย์-ค่าที่รวดเร็วในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ Memcached อย่างเป็นทางการ (BSD-3-Clause) แคชเก็บข้อมูลในหน่วยความจำสูงสุด 64 MB และไม่ถูกจัดเก็บบนดิสก์ ดังนั้นข้อมูลแคชจะหายไปเมื่อแอปเริ่มต้นใหม่ เผยแพร่เฉพาะพอร์ตโปรโตคอล Memcached เท่านั้น ไม่มีการยืนยันตัวตนและการเชื่อมต่อไม่เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่าน เขียน ลบ และล้างข้อมูลแคชได้ ใช้เฉพาะ LAN ที่เชื่อถือได้ อย่าเปิดเผยสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกมีขนาดประมาณ 36 MB"
+
+[vi-vn]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached là hệ thống bộ nhớ đệm đối tượng trong bộ nhớ mã nguồn mở trên NAS TerraMaster của bạn, cung cấp điểm cuối bộ nhớ đệm khóa-giá trị nhanh trong một container duy nhất. Được đóng gói từ hình ảnh container Memcached chính thức (BSD-3-Clause); bộ nhớ đệm chứa tối đa 64 MB trong bộ nhớ và không được lưu trên đĩa, vì vậy dữ liệu đệm sẽ bị mất khi ứng dụng khởi động lại. Chỉ cổng giao thức Memcached được xuất bản. Không có xác thực và kết nối không được mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc, ghi, xóa và làm trống dữ liệu đệm. Chỉ dùng trong LAN đáng tin cậy, không bao giờ phơi bày ra internet. Lần tải xuống đầu tiên khoảng 36 MB."
+
+[id-id]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached adalah sistem caching objek dalam memori sumber terbuka di NAS TerraMaster Anda, menyediakan endpoint cache kunci-nilai yang cepat dalam satu kontainer. Dikemas dari image kontainer Memcached resmi (BSD-3-Clause); cache menyimpan hingga 64 MB di memori dan tidak disimpan di disk, sehingga data cache hilang saat aplikasi dimulai ulang. Hanya port protokol Memcached yang diterbitkan. Tidak ada autentikasi dan koneksi tidak terenkripsi, sehingga siapa pun yang dapat menjangkau port dapat membaca, menulis, menghapus, dan mengosongkan data cache. Hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 36 MB."
+
+[ar-sa]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached هو نظام تخزين مؤقت للكائنات في الذاكرة مفتوح المصدر على جهاز TerraMaster NAS الخاص بك، يوفر نقطة نهاية سريعة لذاكرة التخزين المؤقت للمفتاح والقيمة في حاوية واحدة. مُعبأ من صورة حاوية Memcached الرسمية (BSD-3-Clause)؛ تحتفظ ذاكرة التخزين المؤقت بما يصل إلى 64 ميغابايت في الذاكرة ولا تُخزن على القرص، لذا تُفقد البيانات المخزنة مؤقتًا عند إعادة تشغيل التطبيق. يُنشر منفذ بروتوكول Memcached فقط. لا توجد مصادقة والاتصال غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة البيانات المخزنة مؤقتًا وكتابتها وحذفها ومسحها. شبكة محلية موثوقة فقط، لا تعرضه أبدًا للإنترنت. التنزيل الأول حوالي 36 ميغابايت."
+
+[he-il]
+name = "Memcached"
+auth = "fe2131-art"
+descript = "Memcached הוא מערכת מטמון אובייקטים בזיכרון בקוד פתוח ב-NAS של TerraMaster, המספקת נקודת קצה מהירה של מטמון מפתח-ערך במכל יחיד. ארוז מתמונת המכל הרשמית של Memcached (BSD-3-Clause); המטמון מחזיק עד 64 MB בזיכרון ואינו נשמר בדיסק, ולכן נתוני המטמון אובדים כשהאפליקציה מופעלת מחדש. רק פורט פרוטוקול Memcached מתפרסם. אין אימות והחיבור אינו מוצפן, כך שכל מי שיכול להגיע לפורט יכול לקרוא, לכתוב, למחוק ולרוקן נתוני מטמון. רשת LAN מהימנה בלבד, לעולם אל תחשפו אותו לאינטרנט. ההורדה הראשונה היא כ-36 MB."
