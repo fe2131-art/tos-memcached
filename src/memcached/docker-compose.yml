@@ -24,9 +24,10 @@ services:
       - "18153:11211"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: override — the image declares User
-    # memcache, so the server already runs unprivileged
-    # by design, and its entrypoint only prepends the
+    # The image declares User memcache, so the server
+    # already runs unprivileged by design (V1 fix
+    # 2026-12-14: user made explicit, was implicit
+    # before). Its entrypoint only prepends the
     # memcached command when given flags. No
     # entrypoint/command override either: the image's
     # own Cmd (memcached, no flags) boots the server
@@ -38,6 +39,7 @@ services:
     # can read, write, delete and flush cached data —
     # trusted LAN only, never expose it to the internet
     # (see the .lang, disclosed in all 26 languages).
+    user: "memcache"
     healthcheck:
       # No built-in HEALTHCHECK in the image config, and
       # the image ships no nc/curl/wget. The probe uses
